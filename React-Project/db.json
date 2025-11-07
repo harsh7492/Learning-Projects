@@ -1,0 +1,34 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Harsh",
+      "email": "harshrai24685@gmail.com"
+    },
+    {
+      "id": "2",
+      "name": "Rahul",
+      "email": "rai24685@gmail.com"
+    },
+    {
+      "id": "3",
+      "name": "Rajesh",
+      "email": "harshrai2@gmail.com"
+    },
+    {
+      "id": "4",
+      "name": "Virat",
+      "email": "harshrai24685@gmail.com"
+    },
+    {
+      "id": "5",
+      "name": "Lokesh",
+      "email": "harshrai24685@gmail.com"
+    },
+    {
+      "id": "6",
+      "name": "Rohit",
+      "email": "rohit24685@gmail.com"
+    }
+  ]
+}

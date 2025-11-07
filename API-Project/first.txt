@@ -1,0 +1,5 @@
+Read=app.get('/profile',(req,res)=>{})
+Create=app.post('/profile',(req,res)=>{})
+Update=app.put('/profile',(req,res)=>{})
+Delete=app.delete('/profile',(req,res)=>{})
+http inbuild method
