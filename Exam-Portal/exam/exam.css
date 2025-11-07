@@ -1,0 +1,192 @@
+
+.container-fulied {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color:azure;
+  color: rgb(0, 0, 0);
+  padding: 20px;
+ 
+
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  /* Additions for centering and vertical alignment */
+  align-items: center; /* Aligns items vertically in the center */
+  justify-content: center; /* Aligns items horizontally in the center */
+ /* Ensures the row takes at least the full viewport height */
+ gap: 20px;
+ 
+}
+.img img {
+  width: 4em;
+  height: 4em;
+  object-fit: contain;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+
+  background-color:azure;
+
+  font-family: Arial, sans-serif;
+  color: #61dafb;
+}
+
+.timer-container {
+  border-radius: 20px;
+}
+
+.timer-display {
+  font-size: 2em;
+  font-weight: bold;
+  text-align: center;
+  letter-spacing: 3px;
+}
+
+
+.big-box {
+  background-color: white;
+  max-width: 900px;
+  width: 800px;
+  height: 550px; /* This height will be matched by 'right' */
+  margin-left: 30px;
+  color: black;
+  text-align: left;
+  padding: 30px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+   box-shadow: 5px 5px 8px lightblue;
+}
+
+.question-content {
+  flex-grow: 1;
+}
+
+.btns {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 8em;
+  padding: 15px;
+  flex-shrink: 0;
+}
+.btns:hover{
+      border-top: 1px solid gray;
+    
+}
+
+.next_btn {
+  border: none;
+  margin: 5px;
+  width: 100px;
+  height: 50px;
+  border-radius: 10px;
+  text-align: center;
+  background-color: #0000ff;
+  color: #fff;
+}
+.next_btn:hover{
+    background-color: oklch(34.66% 0.24022 264.073);
+}
+
+
+.radio {
+  margin-left: 90px;
+}
+
+input[type="radio"] {
+  margin-left: 20px;
+  transform: scale(1.8);
+  margin-bottom: 10px;
+}
+
+.mark-checkbox {
+  position: absolute;
+    right: 25em; 
+    bottom: 7.9em;
+  font-size: 25px;
+}
+
+.mark-checkbox input[type="checkbox"] {
+  transform: scale(2.5);
+  margin-right: 15px;
+}
+
+.right {
+  background-color: #ffffff;
+  border-radius: 10px;
+  /* Modified height to match .big-box */
+  height: 550px;
+  padding: 20px;
+  width: 25%;
+ border-left: 6px solid rgb(196, 196, 196);
+  box-shadow: 5px 5px 8px lightblue;
+}
+
+.button-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.button-row {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.question-btn {
+  width: 50px;
+  height: 50px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background-color: #fff;
+  color: #333;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.question-btn:hover {
+  background-color: #f0f0f0;
+  border-color: #ccc;
+}
+
+.question-btn:active {
+  background-color: #e0e0e0;
+  transform: scale(0.98);
+}
+
+.qstatus {
+  text-align: center;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.submit-btn {
+  border-radius: 5px;
+  width: 100%;
+  max-width: 200px;
+  margin: 0 auto;
+  background-color: #28a745;
+  color: white;
+  height: 40px;
+  border: none;
+  font-weight: bold;
+  display: block;
+  transition: background-color 0.2s ease;
+  margin-top: 40px;
+}
+
+.submit-btn:hover {
+  background-color: #218838;
+} 
