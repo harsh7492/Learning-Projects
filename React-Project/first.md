@@ -39,3 +39,4 @@ function renderData() {
 create use Effect to call render fiunction one time and in render function use url and fetch by default get use with then method then in displal data create table and put data using map and key
 then Add three text box change method and use state
 after that create delete method and delete button
+ npx json-server db.json
